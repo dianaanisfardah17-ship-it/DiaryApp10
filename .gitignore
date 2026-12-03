@@ -1,0 +1,32 @@
+# dependensi (ratusan MB, bisa diinstal ulang dengan npm install)
+node_modules/
+
+# RAHASIA: jangan pernah diupload
+.env
+.env.*
+!.env.example
+
+# hasil build dan cache
+.expo/
+dist/
+web-build/
+.metro-health-check*
+*.tsbuildinfo
+expo-env.d.ts
+
+# log dan file sistem
+*.log
+npm-debug.*
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
+
+# kunci dan sertifikat
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
